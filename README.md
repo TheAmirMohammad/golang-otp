@@ -39,8 +39,8 @@ DB_TYPE=postgres docker compose up --build
 - `GET /users/{id}` (JWT)
 
 ## Rate limiting & OTP
-- Max **3** OTP requests in **10 minutes** per phone (env: `OTP_MAX_REQUESTS`, `OTP_WINDOW_MINUTES`)
-- OTP expiry **2 minutes** (env: `OTP_EXPIRY_SECONDS`)
+- Max **3** OTP requests in **10 minutes** per phone (env: `OTP_REQUEST_LIMIT`, `OTP_REQUEST_WINDOW_MINUTES`)
+- OTP expiry **2 minutes** (env: `OTP_EXPIRY_MINUTES`)
 
 ## JWT
 Set `JWT_SECRET` (default `dev-secret-change-me`), expires in `JWT_EXPIRY_HOURS` (default 24h).
