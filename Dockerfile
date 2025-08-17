@@ -12,6 +12,6 @@ FROM alpine:3.20
 WORKDIR /app
 COPY --from=build /app/server .
 COPY --from=build /app/docs ./docs
-ENV HTTP_PORT=8080
+ENV APP_PORT=8080
 EXPOSE 8080
 CMD ["./server"]
